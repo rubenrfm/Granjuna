@@ -75,7 +75,7 @@ class Economy:
             return 0  # won't even produce first yield
 
         max_y = d["fert_max"] if fertilized else d["unfert_max"]
-        price = max(self.state.price(crop), d["base"])
+        price = self.state.price(crop)
         return max_y * price
 
     def onetime_crop_profit(self, crop, days_available, fertilized=False):
@@ -93,7 +93,7 @@ class Economy:
         interval = d.get("interval", 1)
         max_yields = d.get("yields", 4)
         num_yields = min(max_yields, production_days // interval + 1)
-        price = max(self.state.price(crop), d["base"])
+        price = self.state.price(crop)
         return num_yields * price
 
     def ongoing_crop_profit(self, crop, days_available):
@@ -123,7 +123,7 @@ class Economy:
     def animal_daily_revenue(self, animal):
         """Revenue per day at current market price, ignoring care bonus."""
         product = ANIMAL_DATA[animal]["product"]
-        price = max(self.state.price(product), ANIMAL_DATA[animal]["base"])
+        price = self.state.price(product)
         interval = ANIMAL_DATA[animal]["interval"]
         return price / interval
 
@@ -143,7 +143,7 @@ class Economy:
             return -d["cost"]  # won't produce anything
         production_days = days_available - d["first"]
         num_yields = production_days // d["interval"] + 1
-        product_price = max(self.state.price(d["product"]), d["base"])
+        product_price = self.state.price(d["product"])
         revenue = num_yields * product_price
         feed_cost = days_available * self.animal_daily_feed_cost(animal)
         return revenue - d["cost"] - feed_cost
