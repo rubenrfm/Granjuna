@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,fertilizer_sell_reserve,combined_sha256,passed
+25,50,0.86,107.84,211.58695652173913,211.0,-116.06610073486902,24,1,0,22.448857399984263,executed,0,31DEB1CB13079A87AA599CE681DDE3A9EB61EFCCDDF2321E194E07B0AF50D4E9,True

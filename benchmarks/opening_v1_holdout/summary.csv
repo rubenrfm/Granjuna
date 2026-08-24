@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,forced_wheat_purchase_last_day,stage,passed
+100,200,0.975,16048.17,16206.295918367347,15806.0,14871.989699165399,98,2,0,117.84806200000457,executed,-1,holdout,True

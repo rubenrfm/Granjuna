@@ -1,0 +1,3 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,melon_phase_hire_floor,new_seeds_executed,reused_seeds,new_elapsed_seconds
+25,50,1.0,9149.26,9171.45652173913,9404.0,8591.36228445336,25,0,0,25.29162760003237,12_reused_13_executed,8,13,12,25.29162760003237
+25,50,0.98,8470.08,8430.608695652174,8616.5,7524.756386979443,25,0,0,27.271662799990736,12_reused_13_executed,7,13,12,27.271662799990736

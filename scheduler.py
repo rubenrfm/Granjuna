@@ -1,3 +1,5 @@
+
+
 @dataclass(slots=True)
 class Job:
     priority: float

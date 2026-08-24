@@ -9,6 +9,17 @@ class Node:
 
 from collections import deque
 
+
+@dataclass(slots=True)
+class Node:
+
+    score: float
+
+    action: object
+
+    state=None
+
+
 class Search:
 
     def __init__(self):

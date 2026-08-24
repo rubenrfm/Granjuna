@@ -1,0 +1,5 @@
+seed,seat_a,reward_a,reward_b,margin,result,status_a,status_b,final_money_a,final_money_b,final_shed_count_a,final_shed_count_b,final_shed_spot_value_a,final_shed_spot_value_b,final_shed_items_a,final_shed_items_b
+130000,0,56835.0,56968.0,-133.0,LOSS,DONE,DONE,56835.0,56968.0,13,8,715.0,440.0,"{""WHEAT"":13}","{""WHEAT"":8}"
+130000,1,56968.0,56835.0,133.0,WIN,DONE,DONE,56968.0,56835.0,8,13,440.0,715.0,"{""WHEAT"":8}","{""WHEAT"":13}"
+130001,0,32504.0,32504.0,0.0,DRAW,DONE,DONE,32504.0,32504.0,13,13,728.0,728.0,"{""WHEAT"":13}","{""WHEAT"":13}"
+130001,1,32504.0,32504.0,0.0,DRAW,DONE,DONE,32504.0,32504.0,13,13,728.0,728.0,"{""WHEAT"":13}","{""WHEAT"":13}"

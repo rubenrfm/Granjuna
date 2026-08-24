@@ -1,3 +1,5 @@
+
+
 """
 Economy module — evaluates ROI for crops and animals, accounting for all game
 mechanics: feed costs, structure costs, fertilizer bonuses, time-to-yield, and
@@ -20,6 +22,10 @@ ANIMAL_DATA = {
 }
 
 LAND_PRICES = [1000, 2000, 4000]
+TIME_EXPONENT = 2.10
+MELON_SCORE_WEIGHT = 1.0
+ANIMAL_FEED_WHEAT_SCORE_WEIGHT = 1.60
+SCORE_DIAGNOSTIC = None
 
 
 def _fib(n):
@@ -160,7 +166,10 @@ class Economy:
 
     def best_crop_for_days(self, days_available):
         """Choose the best crop to plant given days remaining."""
+        scores = {crop: None for crop in CROP_DATA}
         if days_available < 2:
+            if SCORE_DIAGNOSTIC is not None:
+                SCORE_DIAGNOSTIC(self._crop_score_snapshot(days_available, scores, None))
             return None  # nothing can grow
 
         best = None
@@ -177,13 +186,36 @@ class Economy:
                 profit = self.onetime_crop_profit(crop, days_available)
                 time = d["max_day"]
 
-            roi = profit / max(1, min(time, days_available))
+            time = max(1.0, min(time, days_available))
+            roi = profit / (time ** TIME_EXPONENT)
+            if crop == "MELON":
+                roi *= MELON_SCORE_WEIGHT
+            if crop == "WHEAT" and sum(self.state.count_animals().values()) > 0:
+                roi *= ANIMAL_FEED_WHEAT_SCORE_WEIGHT
+            scores[crop] = roi
 
             if roi > best_roi:
                 best_roi = roi
                 best = crop
 
+        if SCORE_DIAGNOSTIC is not None:
+            SCORE_DIAGNOSTIC(self._crop_score_snapshot(days_available, scores, best))
         return best
+
+    def _crop_score_snapshot(self, days_available, scores, chosen_crop):
+        return {
+            "day": self.state.day,
+            "hour": self.state.hour,
+            "step": self.state.step,
+            "player": self.state.player,
+            "days_available": days_available,
+            "prices": {
+                crop: self.state.price(crop)
+                for crop in CROP_DATA
+            },
+            "scores": scores.copy(),
+            "chosen_crop": chosen_crop,
+        }
 
     def should_buy_animal(self, animal, days_available):
         """Is this animal worth buying given days remaining?"""

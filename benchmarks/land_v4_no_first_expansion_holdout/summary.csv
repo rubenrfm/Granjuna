@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,first_expansion_min_productive_tiles
+100,200,0.875,5446.17,5478.627551020408,4813.75,4454.7283603347705,92,8,0,0,executed,26

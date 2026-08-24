@@ -1,5 +1,6 @@
 from collections import deque
 
+
 class Market:
 
     HISTORY = 20

@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,enable_fertilizer_application,stage,passed
+100,200,0.67,586.32,584.0,447.0,379.6385383574311,68,32,0,124.32477730000392,executed,False,holdout,True

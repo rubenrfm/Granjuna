@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,cow_full_capacity_day,stage,passed
+100,200,0.895,3041.2,3044.2551020408164,2877.5,2621.1708352651226,91,9,0,129.9740292999777,executed,12,holdout,True

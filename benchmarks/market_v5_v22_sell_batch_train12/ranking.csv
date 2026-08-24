@@ -1,0 +1,7 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,sell_max_units_per_item,passed_train_filter
+12,24,1.0,2445.5,2453.3,2426.0,2289.750476200932,12,0,0,16.913603700057138,executed,50,True
+12,24,1.0,2445.5,2453.3,2426.0,2289.750476200932,12,0,0,16.767220000037923,executed,75,True
+12,24,1.0,2445.5,2453.3,2426.0,2289.750476200932,12,0,0,17.097562499984633,executed,100,True
+12,24,1.0,2113.5,2121.3,2094.0,1957.7504762009323,12,0,0,17.46526000002632,executed,40,True
+12,24,1.0,2077.25,2081.65,2054.0,1925.1598907146679,12,0,0,0.0,reused,30,True
+12,24,0.25,0.0,0.0,0.0,0.0,0,0,12,0.0,reused,15,False

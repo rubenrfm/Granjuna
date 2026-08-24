@@ -1,0 +1,3 @@
+variant,first_purchase_day,first_live_day,cow_bought,max_live_cows,replacement_proxy,observed_live_drops,cow_days,cow_spend,milk_harvested,milk_revenue,fertilizer_harvested,fertilizer_revenue,wheat_spend,direct_cash_return,feed_actions,care_actions,collect_fertilizer_actions,move_actions,final_money,peak_productive_tiles
+V5_control,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1909.25,18556.708333333332,27.166666666666668
+V6_cows5,15.0,15.833333333333334,6.041666666666667,5.0,1.0416666666666667,0.4166666666666667,67.45833333333333,2416.6666666666665,47.208333333333336,12670.597618663267,35.416666666666664,3148.216470698462,7959.0,5443.147422695062,59.833333333333336,55.333333333333336,35.416666666666664,1945.5,25520.25,27.166666666666668

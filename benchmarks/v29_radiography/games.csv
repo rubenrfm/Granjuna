@@ -1,0 +1,5 @@
+seed,seat_a,reward_a,reward_b,margin,result,status_a,status_b,final_money_a,final_money_b,final_shed_count_a,final_shed_count_b,final_shed_spot_value_a,final_shed_spot_value_b,final_shed_items_a,final_shed_items_b
+178000,0,46419.0,47557.0,-1138.0,LOSS,DONE,DONE,46419.0,47557.0,0,0,0,0,{},{}
+178000,1,47557.0,46419.0,1138.0,WIN,DONE,DONE,47557.0,46419.0,0,0,0,0,{},{}
+178001,0,83481.0,12899.0,70582.0,WIN,DONE,DONE,83481.0,12899.0,0,0,0,0,{},{}
+178001,1,12899.0,83481.0,-70582.0,LOSS,DONE,DONE,12899.0,83481.0,0,0,0,0,{},{}

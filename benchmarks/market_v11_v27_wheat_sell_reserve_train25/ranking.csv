@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,animal_wheat_sell_reserve_per_animal,passed_train25,strong_lcb95,combined_csv_sha256
+25,50,0.56,-16.02,55.93478260869565,0.0,-214.58824617405475,12,7,6,22.768482299987227,executed,3,False,False,26F40CE727BF5BA76E23A45B78B171376267DACA5DE88559273985BDA24A7A69

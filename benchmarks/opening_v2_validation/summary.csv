@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,early_hire_floor,stage,passed
+50,100,0.65,-1059.53,-546.4166666666666,343.5,-2617.9137291455017,30,20,0,63.97483970003668,executed,2,validation,False

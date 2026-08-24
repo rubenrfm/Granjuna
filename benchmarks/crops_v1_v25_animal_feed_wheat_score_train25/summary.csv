@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,animal_feed_wheat_score_weight,passed
+25,50,0.84,1364.6,1376.195652173913,1153.0,869.044338876045,22,2,1,22.640373200003523,executed,1.6,True

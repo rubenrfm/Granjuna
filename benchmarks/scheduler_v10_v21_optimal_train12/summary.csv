@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,optimal_global_assignment,candidate_move_mean,baseline_move_mean,move_delta_mean,passed_train_filter
+12,24,0.6666666666666666,-824.75,762.95,716.0,-4447.406625502892,8,4,0,47.40000219998183,executed,True,1790.4583333333333,1853.0,-62.54166666666674,False

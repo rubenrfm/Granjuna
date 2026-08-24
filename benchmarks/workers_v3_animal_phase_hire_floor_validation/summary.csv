@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,animal_phase_hire_floor
+50,100,0.75,3084.33,3052.6666666666665,2391.0,2358.433814376849,49,1,0,0,executed,5

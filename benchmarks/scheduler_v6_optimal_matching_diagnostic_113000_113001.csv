@@ -1,0 +1,5 @@
+seed,seat_a,reward_a,reward_b,margin,result,status_a,status_b,final_money_a,final_money_b,final_shed_count_a,final_shed_count_b,final_shed_spot_value_a,final_shed_spot_value_b,final_shed_items_a,final_shed_items_b,first_expansion_day_a,productive_tiles_before_first_expansion_a,cash_before_first_expansion_a,cash_after_first_expansion_a,third_expansion_day_b,peak_productive_tiles_a,move_actions_a,move_actions_b
+113000,0,64153.0,63306.0,847.0,WIN,DONE,DONE,64153.0,63306.0,11,11,605.0,605.0,"{""WHEAT"":11}","{""WHEAT"":11}",,,,,,25,1845,1861
+113000,1,64153.0,63306.0,847.0,WIN,DONE,DONE,64153.0,63306.0,11,11,605.0,605.0,"{""WHEAT"":11}","{""WHEAT"":11}",,,,,,25,1845,1861
+113001,0,43234.0,43938.0,-704.0,LOSS,DONE,DONE,43234.0,43938.0,13,11,637.0,539.0,"{""WHEAT"":13}","{""WHEAT"":11}",,,,,,25,1809,1893
+113001,1,42980.0,43143.0,-163.0,LOSS,DONE,DONE,42980.0,43143.0,8,11,392.0,539.0,"{""WHEAT"":8}","{""WHEAT"":11}",,,,,,25,1853,1890

@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,cow_branch_min_day,passed
+25,50,0.82,368.18,705.7826086956521,3744.0,-2548.3233917422144,19,6,0,19.889112500008196,executed,6,False

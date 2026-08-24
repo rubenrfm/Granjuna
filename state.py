@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 from typing import Dict, List, Tuple, Any
 
+
 SHED_ADJACENT = [(4, 4), (5, 4), (4, 5), (5, 5)]
 
 

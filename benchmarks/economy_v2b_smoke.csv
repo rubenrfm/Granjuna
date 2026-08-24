@@ -1,0 +1,3 @@
+seed,seat_a,reward_a,reward_b,margin,result,status_a,status_b,final_money_a,final_money_b,final_shed_count_a,final_shed_count_b,final_shed_spot_value_a,final_shed_spot_value_b,final_shed_items_a,final_shed_items_b
+0,0,13529.0,15780.0,-2251.0,LOSS,DONE,DONE,13529.0,15780.0,1,0,39.0,0,"{""WHEAT"":1}",{}
+0,1,15760.0,13529.0,2231.0,WIN,DONE,DONE,15760.0,13529.0,0,1,0,39.0,{},"{""WHEAT"":1}"

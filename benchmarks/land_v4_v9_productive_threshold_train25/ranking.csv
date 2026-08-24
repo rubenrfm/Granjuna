@@ -1,0 +1,4 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,first_expansion_min_productive_tiles,first_expansion_rate,first_expansion_games,actual_first_expansion_day_mean,actual_first_expansion_day_median,productive_tiles_at_expansion_mean,productive_tiles_at_expansion_median,peak_productive_tiles_mean,peak_productive_tiles_max,cash_before_expansion_mean,cash_after_expansion_mean,cash_change_around_expansion_mean
+25,50,0.9,5925.72,5867.173913043478,5997.0,4222.835895143348,24,1,0,0,locked+executed,26,0.0,0,0.0,0.0,0.0,0.0,24.96,25.0,0.0,0.0,0.0
+25,50,0.86,5159.1,5033.891304347826,5221.0,3556.3742260906474,24,1,0,0,locked+executed,25,0.1,5,4.0,4.0,25.0,25.0,25.38,31.0,1583.0,471.0,-1112.0
+25,50,0.84,5018.04,4842.804347826087,5486.0,3485.7489427349124,24,1,0,0,locked+executed,24,0.18,9,4.0,4,24.22222222222222,24,25.5,31.0,1698.5555555555557,583.0,-1115.5555555555557

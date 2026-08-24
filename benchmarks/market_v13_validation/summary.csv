@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,animal_feed_purchase_interval_hours,stage,passed
+50,100,0.92,1279.64,1200.53125,785.5,919.8926111180792,49,1,0,66.82494229997974,executed,12,validation,True

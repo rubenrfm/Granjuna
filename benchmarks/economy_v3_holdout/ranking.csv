@@ -1,0 +1,2 @@
+time_exponent,seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source
+2.1,100,200,0.74,1723.46,1710.4489795918366,1672.5,1440.955482474425,93,7,0,0.0,reused

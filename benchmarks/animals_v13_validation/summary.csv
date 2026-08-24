@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,max_cows,stage,passed
+50,100,0.72,2807.65,2856.5625,3482.5,1971.742335326443,40,10,0,60.752031399984844,executed,13,validation,True

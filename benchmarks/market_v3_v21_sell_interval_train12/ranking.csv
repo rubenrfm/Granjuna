@@ -1,0 +1,3 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,sell_interval_hours,passed_train_filter
+12,24,1.0,3074.625,3137.65,3140.5,2835.7052607552955,12,0,0,16.667929699993692,executed,1,True
+12,24,0.08333333333333333,0.0,0.0,0.0,0.0,0,0,12,0.0,reused,6,False

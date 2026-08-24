@@ -1,0 +1,2 @@
+seeds,games,win_rate,paired_margin_mean,paired_trimmed_mean,paired_margin_median,lcb95,positive_seeds,negative_seeds,neutral_seeds,elapsed_seconds,source,animal_phase_hire_floor,stage,passed
+100,200,0.78,623.06,607.8826530612245,793.25,358.6286613131881,80,20,0,109.73102419998031,executed,7,holdout,True
